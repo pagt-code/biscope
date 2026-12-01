@@ -3,7 +3,7 @@
 > Auto-generated from [`config.js`](../../config.js) and [`drive-manifest.js`](../../drive-manifest.js) by `scripts/generate-prompts.mjs`.
 
 - **Target (Google Sheet):** [Bangalore Events](https://docs.google.com/spreadsheets/d/1bD7iUv2YTf8aKaoOxntbqucqKP9RN7t825NWB8aTc0Q/edit)
-- **Drive Folder:** [Open Google Drive Folder](https://drive.google.com/drive/folders/1cVHSyWRqsO2JVQhBGjZRvfGex4yH4EVy?usp=sharing)
+- **Drive Folder:** [Open Google Drive Folder](https://drive.google.com/drive/folders/1_VPkdgYf_uPpA5vgk6OqfKUcnZAM747f?usp=sharing)
 - **Recommended Cadence:** 2–3× per week
 
 ---
@@ -13,7 +13,7 @@
 ```text
 You are my local culture & live events scout for Bengaluru. Search major ticketing platforms and venue calendars for notable upcoming live Music, Plays/Theatre, and Sports events in Bengaluru over the next 45 days.
 
-Update my Google Sheet titled "Bangalore Events" (https://docs.google.com/spreadsheets/d/1bD7iUv2YTf8aKaoOxntbqucqKP9RN7t825NWB8aTc0Q/edit) inside the Google Drive folder https://drive.google.com/drive/folders/1cVHSyWRqsO2JVQhBGjZRvfGex4yH4EVy?usp=sharing:
+Update my Google Sheet titled "Bangalore Events" (https://docs.google.com/spreadsheets/d/1bD7iUv2YTf8aKaoOxntbqucqKP9RN7t825NWB8aTc0Q/edit) inside the Google Drive folder https://drive.google.com/drive/folders/1_VPkdgYf_uPpA5vgk6OqfKUcnZAM747f?usp=sharing:
 1. Remove any events whose date has already passed.
 2. Keep existing valid upcoming events (preserving their original `Added At` timestamp).
 3. Append newly discovered events with today's ISO-8601 timestamp in `Added At`.

@@ -3,7 +3,7 @@
 > Auto-generated from [`config.js`](../../config.js) and [`drive-manifest.js`](../../drive-manifest.js) by `scripts/generate-prompts.mjs`.
 
 - **Target (Google Sheet):** [Postman Pulse History](https://docs.google.com/spreadsheets/d/1UjgqkNUpbaKR4rJoFtGwblOtlH7VqoKVMCM7YE4wnvQ/edit)
-- **Drive Folder:** [Open Google Drive Folder](https://drive.google.com/drive/folders/1cVHSyWRqsO2JVQhBGjZRvfGex4yH4EVy?usp=sharing)
+- **Drive Folder:** [Open Google Drive Folder](https://drive.google.com/drive/folders/1_VPkdgYf_uPpA5vgk6OqfKUcnZAM747f?usp=sharing)
 - **Recommended Cadence:** Daily (e.g. 8:00 AM)
 
 ---
@@ -19,7 +19,7 @@ You are a market intelligence analyst tracking organic public sentiment for Post
 
 Exclude official marketing press releases and sponsored content—focus only on organic sentiment from the past 24–72 hours.
 
-Append ONE row for today's date (YYYY-MM-DD) to my Google Sheet titled "Postman Pulse History" (https://docs.google.com/spreadsheets/d/1UjgqkNUpbaKR4rJoFtGwblOtlH7VqoKVMCM7YE4wnvQ/edit) inside the Google Drive folder https://drive.google.com/drive/folders/1cVHSyWRqsO2JVQhBGjZRvfGex4yH4EVy?usp=sharing using these EXACT Row 1 columns:
+Append ONE row for today's date (YYYY-MM-DD) to my Google Sheet titled "Postman Pulse History" (https://docs.google.com/spreadsheets/d/1UjgqkNUpbaKR4rJoFtGwblOtlH7VqoKVMCM7YE4wnvQ/edit) inside the Google Drive folder https://drive.google.com/drive/folders/1_VPkdgYf_uPpA5vgk6OqfKUcnZAM747f?usp=sharing using these EXACT Row 1 columns:
 date | overall_score | mentions_count | confidence | pos_pct | neu_pct | neg_pct | news_blogs_score | dev_communities_score | review_sites_score | social_video_score | insomnia_score | bruno_score | hoppscotch_score | apidog_score | doing_well_json | doing_poorly_json | mentions_json
 
 Rules:

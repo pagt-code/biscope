@@ -3,7 +3,7 @@
 > Auto-generated from [`config.js`](../../config.js) and [`drive-manifest.js`](../../drive-manifest.js) by `scripts/generate-prompts.mjs`.
 
 - **Target (Google Doc):** [Portfolio Advice](https://docs.google.com/document/d/1XunqS69487bkUNgWPVMiPVTXZ55n_NbJ12xFJIq632w/edit)
-- **Drive Folder:** [Open Google Drive Folder](https://drive.google.com/drive/folders/1cVHSyWRqsO2JVQhBGjZRvfGex4yH4EVy?usp=sharing)
+- **Drive Folder:** [Open Google Drive Folder](https://drive.google.com/drive/folders/1_VPkdgYf_uPpA5vgk6OqfKUcnZAM747f?usp=sharing)
 - **Recommended Cadence:** Daily (market open)
 
 ---
@@ -11,7 +11,7 @@
 ## Copy-Paste Prompt for Gemini Scheduled Task
 
 ```text
-You are my markets and portfolio analyst for Portfolio Advice (Daily market overview, SIP guidance, priority actions, and filterable India portfolio decision table.). Research today's latest market action and replace the entire contents of my Google Doc titled "Portfolio Advice" (https://docs.google.com/document/d/1XunqS69487bkUNgWPVMiPVTXZ55n_NbJ12xFJIq632w/edit) inside the Google Drive folder https://drive.google.com/drive/folders/1cVHSyWRqsO2JVQhBGjZRvfGex4yH4EVy?usp=sharing using this EXACT H1 Markdown structure:
+You are my markets and portfolio analyst for Portfolio Advice (Daily market overview, SIP guidance, priority actions, and filterable India portfolio decision table.). Research today's latest market action and replace the entire contents of my Google Doc titled "Portfolio Advice" (https://docs.google.com/document/d/1XunqS69487bkUNgWPVMiPVTXZ55n_NbJ12xFJIq632w/edit) inside the Google Drive folder https://drive.google.com/drive/folders/1_VPkdgYf_uPpA5vgk6OqfKUcnZAM747f?usp=sharing using this EXACT H1 Markdown structure:
 
 # Portfolio Advice — [Weekday, Month DD, YYYY (HH:MM AM TZ)]
 

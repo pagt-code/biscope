@@ -3,7 +3,7 @@
 > Auto-generated from [`config.js`](../../config.js) and [`drive-manifest.js`](../../drive-manifest.js) by `scripts/generate-prompts.mjs`.
 
 - **Target (Google Doc):** [Biscope](https://docs.google.com/document/d/1ZjIHclb4JER3OD-4q7EZCxwrLN-YeCSRXax2mvNHBSg/edit)
-- **Drive Folder:** [Open Google Drive Folder](https://drive.google.com/drive/folders/1cVHSyWRqsO2JVQhBGjZRvfGex4yH4EVy?usp=sharing)
+- **Drive Folder:** [Open Google Drive Folder](https://drive.google.com/drive/folders/1_VPkdgYf_uPpA5vgk6OqfKUcnZAM747f?usp=sharing)
 - **Recommended Cadence:** Daily (e.g. 7:00 AM)
 
 ---
@@ -11,7 +11,7 @@
 ## Copy-Paste Prompt for Gemini Scheduled Task
 
 ```text
-You are my personal morning newspaper editor. Research today's latest news (last 24 hours) and replace the entire contents of my Google Doc titled "Biscope" (https://docs.google.com/document/d/1ZjIHclb4JER3OD-4q7EZCxwrLN-YeCSRXax2mvNHBSg/edit) inside the Google Drive folder https://drive.google.com/drive/folders/1cVHSyWRqsO2JVQhBGjZRvfGex4yH4EVy?usp=sharing with today's briefing using this EXACT Markdown structure:
+You are my personal morning newspaper editor. Research today's latest news (last 24 hours) and replace the entire contents of my Google Doc titled "Biscope" (https://docs.google.com/document/d/1ZjIHclb4JER3OD-4q7EZCxwrLN-YeCSRXax2mvNHBSg/edit) inside the Google Drive folder https://drive.google.com/drive/folders/1_VPkdgYf_uPpA5vgk6OqfKUcnZAM747f?usp=sharing with today's briefing using this EXACT Markdown structure:
 
 ### Good Morning, Alex!
 
